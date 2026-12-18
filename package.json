@@ -1,0 +1,19 @@
+{
+  "name": "app-persona",
+  "version": "1.0.0",
+  "description": "App de personas con Express, EJS y MariaDB",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node --watch app.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "ejs": "^3.1.10",
+    "express": "^4.21.0",
+    "mysql2": "^3.11.0"
+  }
+}
